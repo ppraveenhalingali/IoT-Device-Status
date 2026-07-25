@@ -1,277 +1,264 @@
 # 📡 IoT Device Status Prediction using Machine Learning
 
-An intelligent Machine Learning project that predicts the operational status of IoT devices using sensor data. The model analyzes various device parameters such as temperature, humidity, battery voltage, signal strength, CPU usage, memory usage, and packet loss to classify the device health into different operating states.
+> A Machine Learning project that predicts the operational status of IoT devices using sensor data. The project applies data preprocessing, exploratory data analysis (EDA), feature engineering, and a Random Forest Classifier to classify device health based on real-world IoT sensor readings.
 
 ---
 
-## 📖 Project Overview
+## 📌 Project Overview
 
-IoT devices continuously generate sensor data that can be analyzed to detect abnormal behavior and predict device status before failures occur.
+With the rapid growth of the Internet of Things (IoT), monitoring device health has become essential for ensuring reliability and reducing maintenance costs. This project uses Machine Learning to analyze IoT sensor data and predict the operational status of connected devices.
 
-This project applies Machine Learning techniques to classify the operational state of IoT devices based on real-world sensor readings. The workflow includes data preprocessing, exploratory data analysis (EDA), model training, evaluation, and saving the trained model for future predictions.
+The project includes data preprocessing, exploratory data analysis, feature engineering, model training, evaluation, and model serialization for future predictions.
 
 ---
 
 ## 🎯 Objectives
 
-- Predict IoT device operational status
-- Detect abnormal device behavior
-- Improve reliability of IoT systems
-- Perform Exploratory Data Analysis (EDA)
-- Train and evaluate Machine Learning models
+- Predict the operational status of IoT devices.
+- Analyze sensor data using Exploratory Data Analysis (EDA).
+- Train a Machine Learning model for device status classification.
+- Improve predictive maintenance using sensor-based analytics.
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-- Data Cleaning
-- Feature Engineering
-- Exploratory Data Analysis (EDA)
-- Machine Learning Model Training
-- Model Evaluation
-- Device Status Prediction
-- Saved Trained Model (.pkl)
+- 📊 Exploratory Data Analysis (EDA)
+- 🧹 Data Cleaning & Preprocessing
+- 🔧 Feature Engineering
+- 🤖 Random Forest Classification
+- 📈 Model Evaluation
+- 💾 Trained Model Export using Pickle
+- 📡 IoT Device Status Prediction
 
 ---
 
-# 🛠 Technologies Used
+## 🛠 Technologies Used
 
 | Category | Technology |
-|-----------|------------|
-| Language | Python |
+|----------|------------|
+| Programming Language | Python |
 | Notebook | Jupyter Notebook |
 | Data Analysis | Pandas, NumPy |
 | Visualization | Matplotlib, Seaborn |
 | Machine Learning | Scikit-learn |
-| Model Storage | Pickle (.pkl) |
+| Model Storage | Pickle |
 
 ---
 
-# 📂 Repository Structure
+## 📂 Repository Structure
 
 ```
 IoT-Device-Status-Prediction-using-Machine-Learning/
-
-│── Data Analysis (EDA)/
 │
-│── IoT_Device_Status_RF.ipynb
-│
-│── IoT_trained.pkl
-│
+├── Data Analysis (EDA)/
+├── IoT_Device_Status_ML_Dataset.csv
+├── IoT_Device_Status_RF.ipynb
+├── IoT_trained.pkl
 └── README.md
 ```
 
 ---
 
-# 📊 Dataset Features
+## 📊 Dataset
 
-The model uses sensor readings collected from IoT devices.
-
-Example features include:
-
-- Temperature
-- Humidity
-- Battery Voltage
-- Signal Strength
-- CPU Usage
-- Memory Usage
-- Packet Loss
-- Device Status (Target Variable)
-
----
-
-# ⚙ Machine Learning Workflow
+The project uses the dataset:
 
 ```
-        Dataset
-            │
-            ▼
-    Data Preprocessing
-            │
-            ▼
- Missing Value Handling
-            │
-            ▼
- Exploratory Data Analysis
-            │
-            ▼
- Feature Selection
-            │
-            ▼
- Train/Test Split
-            │
-            ▼
- Random Forest Model
-            │
-            ▼
- Model Evaluation
-            │
-            ▼
- Save Trained Model
-            │
-            ▼
- Device Status Prediction
+IoT_Device_Status_ML_Dataset.csv
+```
+
+### Dataset Features
+
+| Feature | Description |
+|----------|-------------|
+| Timestamp | Date and time of sensor reading |
+| Device_ID | Unique IoT device identifier |
+| Device_Type | Type of IoT device |
+| Location | Device deployment location |
+| Connection_Type | Communication protocol used |
+| Temperature_C | Temperature reading (°C) |
+| Humidity_% | Humidity (%) |
+| Vibration_g | Device vibration |
+| Power_W | Power consumption (W) |
+| Battery_Voltage | Battery voltage |
+| Signal_Strength_dBm | Signal strength |
+| Packet_Loss_% | Packet loss (%) |
+| CPU_Usage_% | CPU utilization (%) |
+| Memory_Usage_% | Memory utilization (%) |
+| Device_Status | Target variable |
+
+The dataset contains **500 IoT device records** with both numerical and categorical features used for training and evaluating the Machine Learning model.
+
+---
+
+## ⚙ Machine Learning Workflow
+
+```
+Dataset
+   │
+   ▼
+Data Cleaning
+   │
+   ▼
+Feature Engineering
+   │
+   ▼
+Exploratory Data Analysis
+   │
+   ▼
+Train-Test Split
+   │
+   ▼
+Random Forest Classifier
+   │
+   ▼
+Model Evaluation
+   │
+   ▼
+Save Trained Model
 ```
 
 ---
 
-# 📈 Exploratory Data Analysis (EDA)
+## 🤖 Machine Learning Model
 
-The project includes comprehensive EDA to understand the dataset.
-
-Performed analysis includes:
-
-- Missing Value Analysis
-- Feature Distribution
-- Correlation Matrix
-- Class Distribution
-- Histograms
-- Box Plots
-- Heatmaps
-
----
-
-# 🤖 Machine Learning Model
-
-Model Used
+**Algorithm Used**
 
 - Random Forest Classifier
 
-The model is trained to classify the operational status of IoT devices using multiple sensor parameters.
+### Why Random Forest?
 
-The trained model is saved as:
-
-```
-IoT_trained.pkl
-```
-
-for future predictions.
+- High classification accuracy
+- Handles both categorical and numerical data
+- Robust against overfitting
+- Suitable for multi-feature IoT datasets
 
 ---
 
-# 🚀 Installation
+## 📈 Exploratory Data Analysis (EDA)
 
-Clone the repository
+The project includes:
+
+- Dataset Summary
+- Missing Value Analysis
+- Feature Distribution
+- Correlation Analysis
+- Device Status Distribution
+- Statistical Analysis
+- Data Visualization
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/ppraveenhalingali/IoT-Device-Status-Prediction-using-Machine-Learning.git
 ```
 
-Move into the project
+Navigate to the project directory:
 
 ```bash
 cd IoT-Device-Status-Prediction-using-Machine-Learning
 ```
 
-Install dependencies
+Install the required libraries:
 
 ```bash
-pip install pandas
-pip install numpy
-pip install matplotlib
-pip install seaborn
-pip install scikit-learn
-pip install jupyter
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
 ---
 
-# ▶️ Usage
+## ▶️ Usage
 
-Open the notebook
+Launch Jupyter Notebook:
 
 ```bash
 jupyter notebook
 ```
 
-Run
+Open:
 
 ```
 IoT_Device_Status_RF.ipynb
 ```
 
-The notebook performs:
+Run all cells to:
 
-- Data Loading
-- Data Cleaning
-- Feature Engineering
-- EDA
-- Model Training
-- Evaluation
-- Prediction
-- Model Saving
+- Load the dataset
+- Perform preprocessing
+- Conduct EDA
+- Train the Random Forest model
+- Evaluate model performance
+- Save the trained model
 
 ---
 
-# 📊 Expected Output
+## 💾 Trained Model
 
-The model predicts the operational status of IoT devices based on sensor readings.
+The trained model is stored as:
 
-Possible predictions include:
+```
+IoT_trained.pkl
+```
 
-- Normal
-- Warning
-- Critical
-- Fault
-
-*(Update these labels if your dataset uses different classes.)*
+It can be loaded later for making predictions without retraining.
 
 ---
 
-# 🌍 Applications
+## 🌍 Applications
 
-- Smart Manufacturing
+- Smart Cities
 - Industrial IoT
 - Predictive Maintenance
-- Smart Agriculture
-- Smart Healthcare
-- Smart Cities
+- Smart Manufacturing
 - Remote Device Monitoring
+- Smart Agriculture
+- Healthcare Monitoring
 
 ---
 
-# 🔮 Future Enhancements
+## 🔮 Future Enhancements
 
-- Real-Time Prediction Dashboard
-- IoT Sensor Integration
-- MQTT Communication
-- Cloud Deployment
-- Flask Web Application
-- Streamlit Dashboard
-- Deep Learning Models
-- Live Device Monitoring
+- Real-time IoT sensor integration
+- Flask/Streamlit web dashboard
+- MQTT support
+- Cloud deployment
+- Deep Learning models
+- Live monitoring and alert system
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Praveen H**
 
 Electronics and Communication Engineering
 
-### Areas of Interest
+**Areas of Interest**
 
 - Embedded Systems
-- IoT
+- Internet of Things (IoT)
 - Machine Learning
 - Artificial Intelligence
-- Python
-- Data Science
+- Python Programming
+- Data Analytics
 
-GitHub:
+**GitHub**
+
 https://github.com/ppraveenhalingali
 
-LinkedIn:
-(Add your LinkedIn Profile)
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub.
 
 ---
 
-# ⭐ Support
-
-If you found this project useful, please consider giving it a ⭐ Star.
-
----
-
-# 📜 License
+## 📜 License
 
 This project is intended for educational and learning purposes.
